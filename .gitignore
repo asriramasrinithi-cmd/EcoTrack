@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+ecotrack_export.csv
+data.txt
+new.txt
+student.dat
+employee.dat
+student.csv
+product.csv
+.env
